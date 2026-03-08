@@ -7,43 +7,170 @@
 
 % --- 1. Tugas ---
 \section{Tugas}
-
-Jawablah pertanyaan-pertanyaan berikut berdasarkan hasil praktikum Anda.
-Sertakan bukti berupa \textit{screenshot} atau penggalan keluaran terminal
-yang relevan pada setiap jawaban.
-
 \begin{enumerate}
-    \item \textbf{[Topik Pertanyaan 1]}\\
-    \textit{TODO: ganti dengan pertanyaan sesungguhnya.}\\[0.3cm]
-    \textbf{Jawaban:}\\
-    \textit{[Isi jawaban di sini]}
-
-    \item \textbf{[Topik Pertanyaan 2]}\\
-    \textit{TODO: ganti dengan pertanyaan sesungguhnya.}
+    \item \textbf{[Tujuan dan Output Praktikum]}\\[0.3cm]
+    \textbf{A. TUJUAN}
     \begin{enumerate}
-        \item[(a)] Sub-pertanyaan a.\\
-        \textbf{Jawaban:} \textit{[Isi jawaban di sini]}
-        \item[(b)] Sub-pertanyaan b.\\
-        \textbf{Jawaban:} \textit{[Isi jawaban di sini]}
+        \item Menjelaskan konsep sistem operasi sebagai pengelola sumber daya komputer.
+        \item Mengidentifikasi fungsi utama sistem operasi (manajemen proses, memori, berkas, dan I/O).
+        \item Membedakan antarmuka GUI dan CLI berdasarkan karakteristik serta penggunaannya.
+        \item Memahami konsep dasar Virtual Machine dan peranannya dalam praktikum sistem operasi.
+    \end{enumerate}
+    
+    \textbf{B. Output}
+    \begin{enumerate}
+        \item \textbf{Pemahaman Tentang Sistem Operasi} -- Sistem Operasi (OS) adalah perangkat lunak sistem yang bertindak sebagai antarmuka atau penghubung antara pengguna (user), perangkat lunak aplikasi, dan perangkat keras komputer. OS berfungsi untuk mengelola seluruh sumber daya pada sistem komputer agar dapat bekerja secara efisien dan menyediakan layanan dasar bagi program aplikasi.
+        \item \textbf{GUI (Graphical User Interface)} adalah antarmuka yang menggunakan tampilan visual seperti ikon, menu, dan jendela sehingga pengguna dapat menjalankan program dengan klik menggunakan mouse. GUI lebih mudah dipahami oleh pengguna karena tampilannya lebih jelas dan tidak perlu menghafal perintah.
+        \item \textbf{CLI (Command Line Interface)} adalah antarmuka berbasis teks yang digunakan dengan cara mengetikkan perintah pada terminal. CLI biasanya digunakan oleh programmer atau administrator sistem karena memberikan kontrol yang lebih luas terhadap sistem dan dapat menjalankan perintah dengan lebih cepat.
     \end{enumerate}
 
-    \item \textbf{[Topik Pertanyaan 3]}\\
-    \textit{TODO: ganti dengan pertanyaan sesungguhnya.}\\[0.3cm]
-    \textbf{Jawaban:}\\
-    \textit{[Isi jawaban di sini]}
+    \item \textbf{[Alat dan Bahan]}\\[0.3cm]
+    \begin{enumerate}
+        \item[(a)]
+        \textbf{Perangkat Keras}
+        \begin{itemize}
+            \item Laptop atau PC dengan prosesor minimal dual-core
+            \item RAM minimal 4 GB (disarankan 8 GB agar lebih lancar)
+            \item Ruang penyimpanan kosong minimal 25 GB
+        \end{itemize}
+        \item[(b)]
+        \textbf{Perangkat Lunak}
+        \begin{itemize}
+            \item Sistem Operasi utama (Windows, macOS, atau Linux) sebagai Host OS
+            \item Oracle VM VirtualBox
+            \item File ISO Ubuntu Desktop
+        \end{itemize}
+    \end{enumerate}
+
+    \item \textbf{[Langkah-Langkah Praktikum]}\\[0.3cm]
+    \textbf{Langkah-langkah Mendownload Ubuntu:}\\[0.2cm]
+    \begin{enumerate}
+        \item Buka browser kemudian kunjungi website \textit{https://ubuntu.com/download/desktop}
+        \item Setelah halaman terbuka, cari bagian Ubuntu Desktop.
+        \item Pilih versi LTS (Long Term Support) karena lebih stabil dan direkomendasikan.
+        \item Klik tombol Download pada versi Ubuntu yang tersedia.
+        \item Proses pengunduhan file Ubuntu akan dimulai secara otomatis.
+    \end{enumerate}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/1/UBUNTU.png}
+    \caption{Tangkapan Layar Website Ubuntu}
+    \end{figure}
+
+    ~\\[0.3cm]
+    \textbf{Langkah-langkah Mendownload VirtualBox:}\\[0.2cm]
+    \begin{enumerate}
+        \item Buka aplikasi browser seperti Google Chrome, Microsoft Edge, atau Mozilla Firefox.
+        \item Ketik alamat \textit{https://www.virtualbox.org/wiki/Downloads} pada kolom pencarian lalu tekan Enter.
+        \item Setelah halaman download terbuka, akan muncul beberapa pilihan sistem operasi.
+        \item Klik Windows Hosts jika menggunakan Windows.
+        \item File installer VirtualBox akan mulai diunduh dan tersimpan di folder Downloads.
+    \end{enumerate}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/1/virtualbox.png}
+    \caption{Tangkapan Layar Website VirtualBox}
+    \end{figure}
+
+    \textbf{Langkah-langkah SetUp Virtual Machine: }\\[0.2cm]
+    \begin{enumerate}
+        \item Buka VirtualBox, klik tombol "New".
+        \item Masukan Nama VirtualBox Yang Ingin dibuat.
+        \item Folder: Biarkan default (biasanya di C:/Users/Nama/VirtualBox VMs).
+        \item ISO Image: Pilih file .iso Ubuntu yang sudah didownload.
+    \end{enumerate}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/1/UBUNTU5.png}
+    \caption{Tangkapan Layar VirtualBox}
+    \end{figure}
+
+    \begin{enumerate}
+        \item Setelah pilih ISO, Buat Akun.
+        \item Username: (bebas, misal: cihuy)
+        \item Password: (bebas)
+        \item Hostname: (PENTING: Jangan pakai spasi!)
+        \item Guest Additions: Centang biar resolusi layar VM bisa full screen otomatis.
+    \end{enumerate}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/1/UBUNTU2.png}
+    \caption{Tangkapan Layar VirtualBox}
+    \end{figure}
+
+    \begin{enumerate}
+        \item Tentukan pembagian sumber daya fisik perangkat ke mesin virtual
+        \item Base Memory (RAM): Alokasikan minimal 4096 MB (4 GB) untuk performa yang optimal.
+        \item Processors: Alokasikan minimal 2 CPU. Pastikan indikator tetap berada di zona hijau untuk menjaga kestabilan komputer utama.
+    \end{enumerate}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/1/UBUNTU3.png}
+    \caption{Tangkapan Layar VirtualBox}
+    \end{figure}
+
+    \begin{enumerate}
+        \item Tentukan kapasitas ruang penyimpanan digital yang akan digunakan oleh Ubuntu.
+        \item Pilih "Create a Virtual Hard Disk Now".
+        \item Disk Size: Alokasikan ruang minimal sebesar 25 GB (Disarankan 40 GB untuk kebutuhan praktikum jangka panjang).
+        \item Klik Next dan tinjau kembali ringkasan konfigurasi sebelum menekan Finish.
+    \end{enumerate}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/1/UBUNTU4.png}
+    \caption{Tangkapan Layar VirtualBox}
+    \end{figure}
+
+    \begin{enumerate}
+        \item Setelah konfigurasi selesai, pilih mesin yang telah dibuat dan klik tombol "Start".
+        \item Pada menu booting (GRUB), pilih opsi "Try or Install Ubuntu" menggunakan tombol navigasi panah dan tekan Enter.
+        \item Sistem akan secara otomatis menjalankan proses penyalinan berkas (copying files). Tunggu hingga muncul permintaan untuk melakukan Restart mesin virtual.
+    \end{enumerate}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/1/Virtualbox5.png}
+    \caption{Tangkapan Layar VirtualBox}
+    \end{figure}
 
     \item \textbf{[Eksplorasi Mandiri]}\\
-    \textit{TODO: ganti dengan pertanyaan eksplorasi sesungguhnya.}\\[0.3cm]
-    \textbf{Jawaban:}\\
-    \textit{[Isi jawaban di sini]}
+    \textbf{A. Mengeksplor Terminal Ubuntu}\\
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{Figure/1/Virtualbox6.png}
+    \caption{Tangkapan Layar Terminal Ubuntu}
+    \end{figure}
+
+    \textit{}\\[0.3cm]
+    \textbf{B. Mengeksplor Software Ubuntu}\\
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Figure/1/Virtualbox7.png}
+    \caption{Tangkapan Layar Software}
+    \end{figure}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Figure/1/Virtualbox8.png}
+    \caption{Tangkapan Layar Software}
+    \end{figure}
+
+
 \end{enumerate}
 
 % --- 2. Kesimpulan ---
 \newpage
 \section{Kesimpulan}
 
-\noindent\textit{[TODO: Tuliskan kesimpulan dari praktikum yang telah dilaksanakan.
-Kesimpulan hendaknya menjawab tujuan-tujuan pada modul praktikum, minimal 2--3 paragraf.]}
+\noindent\textit{Berdasar praktikum yang telah dilakukan, dapat disimpulkan bahwa proses mendownload Ubuntu dilakukan melalui beberapa langkah utama, yaitu dengan membuka website resmi Ubuntu melalui browser, kemudian memilih versi Ubuntu Desktop yang tersedia, dan menekan tombol download untuk mengunduh file ISO Ubuntu. Setelah proses pengunduhan selesai, file ISO tersebut akan tersimpan di komputer dan dapat digunakan sebagai media instalasi pada VirtualBox untuk menjalankan sistem operasi Ubuntu. Dengan mengikuti langkah-langkah tersebut, pengguna dapat memperoleh file instalasi Ubuntu secara resmi dan siap digunakan dalam proses praktikum sistem operasi.}
 
 % --- 3. Lampiran: Bukti Penggunaan AI ---
 \newpage
@@ -64,23 +191,30 @@ sebagai pelanggaran integritas akademik.
 \begin{tabulary}{\textwidth}{|L|L|}
 \hline
 \textbf{Keterangan}   & \textbf{Isian} \\ \hline
-Nama alat AI          & \textit{(contoh: ChatGPT, GitHub Copilot, Gemini, dst.)} \\ \hline
-Versi / Model         & \textit{(contoh: GPT-4o, Gemini 1.5 Pro, dst.)} \\ \hline
-Tanggal penggunaan    & \textit{TODO: isi tanggal} \\ \hline
-Tujuan penggunaan     & \textit{TODO: jelaskan secara singkat untuk apa AI digunakan} \\ \hline
+Nama alat AI          & \textit{GitHub Copilot, Blackbox Ai} \\ \hline
+Versi / Model         & \textit{-} \\ \hline
+Tanggal penggunaan    & \textit{08/03/2026} \\ \hline
+Tujuan penggunaan     & \textit{Untuk membenarkan eror yang terjadi pada kodingan} \\ \hline
 \end{tabulary}
 \end{table}
 
 \subsection{Tangkapan Layar Percakapan AI}
-
-Sertakan tangkapan layar (\textit{screenshot}) percakapan dengan AI sebagai
-bukti otentik. Setiap gambar harus memperlihatkan \textbf{prompt} yang dikirimkan
-dan \textbf{respons} yang diterima secara jelas.
-
-\begin{figure}[h]
+\begin{figure}[H]
     \centering
-    % TODO: ganti dengan screenshot percakapan AI Anda
-    \includegraphics[width=0.85\textwidth]{Figure/ifitera-header.png}
-    \caption{Tangkapan Layar Percakapan AI --- Sesi 1 (TODO: ganti caption)}
+    \includegraphics[width=1\textwidth]{Figure/1/Virtualbox9.png}
+    \caption{Tangkapan Layar Percakakapan AI}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{Figure/1/Virtualbox10.png}
+    \caption{Tangkapan Layar Percakapan AI}
+\end{figure}
+
+\begin{figure}[b]
+    \centering
+    \includegraphics[width=1\textwidth]{Figure/ifitera-header.png}
+    \caption{}
     \label{fig:h01-ai-screenshot-1}
 \end{figure}
+
